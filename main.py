@@ -32,7 +32,7 @@ def run_finance_agent(messages: List[Dict[str, Any]], session: FinanceSession) -
         try:
             
             response = client.responses.create(
-                model="gpt-5-nano",
+                model="gpt-6-luna",
                 input=messages,
                 tools=tools
             )
@@ -89,7 +89,7 @@ def run_finance_agent(messages: List[Dict[str, Any]], session: FinanceSession) -
     full_text = ""
     try:
         stream = client.responses.create(
-            model="gpt-5-nano",
+            model="gpt-6-luna",
             input=messages,
             stream=True
         )
